@@ -10,6 +10,7 @@ import 'package:flutter_14/class6.dart';
 import 'package:flutter_14/class7.dart';
 import 'package:flutter_14/class_3.dart';
 import 'package:flutter_14/class_5.dart';
+import 'package:flutter_14/curd/crud.dart';
 import 'package:flutter_14/gridView.dart';
 import 'package:flutter_14/home.dart';
 import 'package:flutter_14/list.dart';
@@ -19,9 +20,11 @@ import 'package:flutter_14/widget/Assignment1.dart';
 import 'package:flutter_14/widget/NavigationUI.dart';
 import 'package:flutter_14/widget/assignment2.dart';
 import 'package:flutter_14/widget/lifecycle.dart';
+import 'package:flutter_14/widget/ui/task_home_page.dart';
 
 import 'ContactList.dart';
 import 'TouchandGesture.dart';
+
 import 'drag.dart';
 
 
@@ -79,6 +82,10 @@ routes:
     '/management' : (context) => MoneyManagement(),
     '/ AssignmentScreen1' : (context) =>  AssignmentScreen(),
     '/contactlist' : (context) => ContactList(),
+    '/task' : (context) => TaskHomePage(),
+
+
+    '/crud' : (context) =>  Crud(),
 
     '/test2' : (context){
       final args = ModalRoute.of(context)!.settings.arguments as Map<String,dynamic>;
@@ -88,7 +95,7 @@ routes:
 
   },
 
-     initialRoute: '/contactlist',
+      initialRoute: '/crud',
     );
   }
 }
